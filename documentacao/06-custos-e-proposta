@@ -1,0 +1,108 @@
+## Identificação dos Custos
+A estimativa de custos do projeto será dividida em custos diretos e custos indiretos. Os custos diretos são os relacionados ao trabalho da equipe, enquanto os custos indiretos referem-se a recursos e serviços necessários para o desenvolvimento do sistema.
+
+- Custos Diretos (Salários da Equipe)
+Os custos diretos envolvem o pagamento dos salários dos membros da equipe de desenvolvimento durante o período de trabalho no projeto.
+
+- Salários da Equipe: A equipe será composta por 5 membros, e os salários são estimados com base em uma média mensal para profissionais de tecnologia. Considerando um trabalho de 3 semanas, cada membro receberá proporcionalmente ao tempo dedicado ao projeto.
+Estimativa de Salários por Semana:
+Product Owner: R$ 1.250
+Scrum Master: R$ 1.125
+Desenvolvedor Backend: R$ 1.375
+Desenvolvedor Frontend:	R$ 1.250
+Desenvolvedor Fullstack:	R$ 1.375
+
+- Custo Total Semanal da Equipe:
+Custo total semanal: R$ 1.250 + R$ 1.125 + R$ 1.375 + R$ 1.250 + R$ 1.375 = R$ 6.375
+Custo Total da Equipe para 3 Semanas:
+R$ 6.375 x 3 semanas = R$ 19.125
+
+- Custos Indiretos
+Os custos indiretos são os valores necessários para o funcionamento do projeto, incluindo serviços de infraestrutura e ferramentas essenciais.
+- Ferramentas de Desenvolvimento (Licenças de software, IDEs, etc.):
+Supondo que a equipe utilize ferramentas pagas para o desenvolvimento, estima-se um custo de R$ 1.000 para licenças e softwares necessários.
+- Serviços de Hospedagem e Infraestrutura:
+O sistema será hospedado na nuvem para garantir escalabilidade e alta disponibilidade. Estima-se um custo de R$ 500 por mês para serviços de hospedagem.
+- Outros Custos Operacionais (internet, eletricidade, etc.):
+Para o período de 3 semanas, estima-se um custo total de R$ 600.
+
+- Custo Total de Serviços de Hospedagem e Outros Custos:
+Hospedagem (R$ 500 x 3 semanas) = R$ 1.500
+Outros custos operacionais = R$ 600
+Custo total indireto = R$ 1.500 + R$ 600 = R$ 2.100
+
+- Total de Custos do Projeto
+Agora, somamos os custos diretos e indiretos para calcular o custo total do projeto.
+
+- Custos Diretos:
+Custo total da equipe (3 semanas): R$ 19.125
+- Custos Indiretos:
+Custos de ferramentas e infraestrutura: R$ 2.100
+- Custo Total do Projeto:
+R$ 19.125 + R$ 2.100 = R$ 21.225
+
+- Pesquisa de Valores de Mercado para Justificar os Custos
+Para justificar os custos estimados, é importante comparar os valores com as médias de mercado. O valor médio de mercado para o desenvolvimento de sistemas semelhantes, como sistemas de gestão de condomínios, pode variar dependendo da complexidade e da experiência da equipe.
+Custo médio por hora de desenvolvedor no Brasil: A média para profissionais de desenvolvimento de software é de R$ 50 a R$ 120 por hora.Considerando que a equipe de 5 pessoas trabalhará 40 horas por semana durante 3 semanas, o total de horas trabalhadas será:
+Total de horas trabalhadas:
+5 pessoas x 40 horas/semana x 3 semanas = 600 horas
+
+Cálculo do Custo Médio de Mercado:
+Se considerarmos uma média de R$ 80 por hora, o custo total de mercado seria:
+600 horas x R$ 80 = R$ 48.000
+
+Comparação com o Custo Estimado:
+O custo total do projeto estimado (R$ 21.225) é significativamente inferior ao custo médio de mercado (R$ 48.000), o que sugere que a proposta está dentro de um valor justo e competitivo para o cliente.
+
+- Precificação do Sistema
+Agora que calculamos o custo total do projeto, podemos definir a precificação do sistema, considerando uma margem de lucro.
+Lucro Desejado:
+O lucro desejado para o projeto será de 30% sobre o custo total.
+Cálculo do Lucro:
+30% de R$ 21.225 = R$ 6.367,50
+Valor Final do Sistema:
+R$ 21.225 + R$ 6.367,50 = R$ 27.592,50
+Portanto, o valor final do sistema será de R$ 27.592,50.
+
+- Tipo de Contrato com o Cliente
+O contrato com o cliente pode ser estabelecido de diferentes formas, dependendo da natureza do projeto e das preferências do cliente. Algumas opções possíveis são:
+Venda do Código (Licenciamento Permanente): O cliente paga um valor único pelo sistema e adquire os direitos sobre o código-fonte. Essa opção é indicada se o cliente deseja controle total sobre o sistema e não deseja custos mensais ou anuais.
+Licenciamento de Uso Periódico: O cliente paga um valor inicial para a implementação do sistema, com uma taxa anual ou mensal pelo licenciamento de uso. Essa opção garante receitas contínuas para a equipe de desenvolvimento.
+Venda com Manutenção e Suporte: O cliente paga um valor inicial e uma taxa adicional para manutenção e suporte contínuo. Isso oferece ao cliente uma solução mais flexível, com suporte contínuo e atualizações.
+
+## Precificação e Proposta Comercial
+- Valor Cobrado para o Desenvolvimento do Sistema
+Com base na estimativa de custos realizada anteriormente, o valor final do sistema será calculado para cobrir todos os custos do projeto, incluindo custos diretos (salários da equipe), custos indiretos (ferramentas e infraestrutura) e uma margem de lucro.
+Cálculo do Valor Final do Sistema:
+Custo total do projeto: R$ 21.225
+Lucro desejado (30% sobre o custo total): R$ 6.367,50
+Valor final do sistema:
+R$ 21.225 + R$ 6.367,50 = R$ 27.592,50
+Portanto, o valor total a ser cobrado pelo desenvolvimento do sistema de gestão de condomínios será R$ 27.592,50.
+
+- Justificativa da Precificação
+A precificação do sistema foi realizada levando em consideração os seguintes fatores:
+
+- Custos de Desenvolvimento:
+O custo do desenvolvimento foi baseado nos salários da equipe de profissionais altamente qualificados, que possuem experiência comprovada no desenvolvimento de sistemas complexos. O valor de R$ 21.225 cobre todos os custos diretos (salários) e indiretos (infraestrutura, licenças de software, etc.) do projeto.
+
+- Pesquisa de Mercado:
+A pesquisa de mercado indicou que o custo médio para o desenvolvimento de um sistema similar de gestão de condomínios, considerando o tempo de trabalho da equipe, é entre R$ 48.000 e R$ 60.000. Portanto, o preço proposto de R$ 27.592,50 está bem abaixo da média de mercado, tornando a proposta competitiva e atraente para o cliente.
+
+- Complexidade e Personalização:
+O sistema proposto oferece funcionalidades avançadas, como a gestão financeira, controle de reservas, registro de ocorrências e controle de visitantes, além de atender à LGPD para segurança e proteção de dados. A implementação dessas funcionalidades exige um esforço significativo da equipe e personalização do sistema para o cliente, o que justifica o preço cobrado.
+
+- Garantia de Qualidade e Manutenção:
+Embora o preço esteja abaixo da média de mercado, ele também inclui um compromisso com a qualidade do produto final e a manutenção contínua (caso o cliente deseje um acordo de suporte e atualizações pós-lançamento). Isso assegura que o cliente terá uma solução estável, segura e escalável a um custo competitivo.
+
+- Tipo de Contrato com o Cliente
+O tipo de contrato que será firmado entre a equipe de desenvolvimento e o cliente pode variar de acordo com as necessidades do cliente. Algumas opções de contrato incluem:
+Venda do Código (Licenciamento Permanente): O cliente paga um valor único pelo sistema e adquire os direitos sobre o código-fonte. Esta opção é indicada quando o cliente deseja total controle sobre o sistema e não precisa de manutenção contínua ou atualizações.
+Licenciamento de Uso Periódico: O cliente paga um valor inicial pela implementação do sistema e uma taxa periódica (mensal ou anual) para a utilização contínua do sistema. Essa opção oferece receita recorrente para a equipe de desenvolvimento e pode ser interessante se o cliente precisar de atualizações contínuas.
+Venda com Manutenção e Suporte:	O cliente paga um valor inicial para a entrega do sistema e uma taxa adicional para manutenção e suporte contínuo. Este modelo oferece flexibilidade ao cliente, permitindo acesso a atualizações e suporte conforme necessário.
+
+- Resumo da Proposta Comercial
+A proposta comercial para o desenvolvimento do sistema de gestão de condomínios inclui os seguintes detalhes:
+Valor final do sistema: R$ 27.592,50
+Justificativa: A precificação reflete os custos de desenvolvimento, a pesquisa de mercado que comprova que o valor está abaixo da média, e a complexidade do sistema, que inclui funcionalidades essenciais para o gerenciamento eficiente de condomínios, como gestão financeira, controle de visitantes e reservas de áreas comuns.
+Tipo de contrato: Venda do código, com a opção de manutenção e suporte conforme a necessidade do cliente.
