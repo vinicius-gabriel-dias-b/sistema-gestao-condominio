@@ -1,2 +1,2 @@
 # Cronograma
-![Cronograma](documentacao/cronograma.png
+![Cronograma](documentacao/cronograma.png)
